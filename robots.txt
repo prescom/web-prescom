@@ -1,5 +1,4 @@
-User-Agent: *
-Disallow: 
+User-agent: *
 Disallow: /dokumenty/
-Disallow: /images/
+
 Sitemap: https://www.pres-com.cz/sitemap.xml
